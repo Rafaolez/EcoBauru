@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EcoBauru</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>EcoBauru</h1>
+        <h2>Descarte certo começa aqui.</h2>
+        <p>Descubra onde levar aquilo que você não precisa mais.</p>
+        <p>Qual sua dúvida?</p>
+        <input type="text" placeholder="Ex.: sofá, televisão, entulho...">
+    </header>
+
+    <section class="categorias">
+        <h2>Categorias</h2>
+
+        <div class="lista-categorias">
+            <button>🛏 Móveis</button>
+            <button>📺 Eletrônicos</button>
+            <button>🏗Entulho</button>
+            <button>🎋Poda/Galhos</button>
+            <button>🥂Vidro</button>
+            <button>📦Papel/Papelao</button>
+            <button>🎄Madeira</button>
+            <button>🌍Outros</button>
+        </div>
+
+    </section>
+
+    <section class="produto">
+        <h2>Sofá</h2>
+        <p class="status">✓ ACEITO NOS ECOPONTOS</p>
+        <p>Sofás usados podem ser destinados aos Ecopontos de Bauru.</p>
+
+        <div class="informacao-produto">
+            <h3>Ecoponto recomendado</h3>
+            <p>Ecoponto Mary Dota</p>
+            <p>Rua Américo Finazzi, quadra 4</p>
+            <a href="#" target="_blank">📍 COMO CHEGAR</a>
+        </div>
+    </section>
+
+</body>
+
+</html>
